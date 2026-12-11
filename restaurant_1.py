@@ -18,14 +18,14 @@ def toon_menu():
         print(item)
 
 def doe_bestelling():
-    bestelende = False
-    while bestelende == False:
-        besteling = input("wat wilt u bestellen?")
-        bestelende = (besteling in menu)
-        if bestelende == False:
-            print("dat item staat niet op het menu")
-        else:
-            print(f"u heeft {besteling} besteld, dat kost {menu[besteling]} euro")
+    besteling = input("wat wilt u bestellen?")
+    bestelende = (besteling in menu)
+    if bestelende == True:
+        print(f"u heeft {besteling} besteld, dat kost {menu[besteling]} euro")
+
+    else:
+        print("dat item staat niet op het menu")
+
 
 
 kiezen = True
